@@ -85,7 +85,7 @@ permalink: /
 
     <article class="paper-entry">
       <h3><a href="/files/bdjo_covid_web.pdf">Cash Transfers as a Response to COVID-19: Experimental Evidence from Kenya</a></h3>
-      <p>with <a href="https://wyattjbrooks.com">Brooks</a>, <a href="https://datascience.virginia.edu/people/terence-johnson">Johnson</a>, and <a href="https://kellogg.nd.edu/people/jackline-aridi">Oluoch-Aridi</a>, 2022. <em>Journal of Development Economics</em>, 158: 102929</p>
+      <p>with <a href="https://wyattjbrooks.com">Brooks</a>, <a href="https://datascience.virginia.edu/people/terence-johnson">Johnson</a>, and <a href="https://kellogg.nd.edu/people/jackline-aridi">Oluoch-Aridi</a>, 2022. <em>Journal of Development Economics</em>, 158: 102929.</p>
       <p>Other: <a href="https://www.povertyactionlab.org/evaluation/cash-transfers-during-pandemic-evidence-kenyan-slum">[J-PAL]</a> [<a href="https://www.standardmedia.co.ke/sso/?content=eyJpdiI6ImplQ3Fnc0MzN3NJY2FFTmxrdlhFa1E9PSIsInZhbHVlIjoiR0NURzhZR1EwMEVteXI0NU1SWnVDcXd5dVdSTGJsQkpvS3JVQ2huQi91bVVUM0JhRytnbzFHbkhRczhZcVM1T2k3bC9KelhqR2VFNDA0QStGOTdySnRhS1MyZVVqRWF6WEc2eGRkck93b3M9IiwibWFjIjoiOTViYjkxNmFjMDhlOGNiYzM0OThjZTQ2ZWEzODdkMGZkNmRkMjY2MzE2NTYxZmQxZmQzYTdlMmY2OGMyODU4NSIsInRhZyI6IiJ9">The Standard</a>, reprinted in <a href="https://nation.africa/kenya/blogs-opinion/blogs/give-informal-sector-enterprises-cash-grants-to-speed-up-recovery--3380560">Nation</a>]</p>
     </article>
 
